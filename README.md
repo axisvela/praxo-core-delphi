@@ -48,7 +48,7 @@ See the [full Delphi / Free Pascal README](language/delphi/README.md) for comple
 | Gemini model | native | `TPraxoGeminiAdapter`; FPC HTTP transport; `GenerateStream` reassembles Gemini SSE |
 | MCP client | native | `TPraxoMcpClient`; stdio and `TPraxoHttpMcpTransport` for Streamable HTTP 2025-03-26 |
 | Harmovela sink | native | `TPraxoHarmovelaSink` |
-| OpenTelemetry sink | native (transport seam) | `TPraxoOtelSink`; caller supplies `TPraxoOtelTransport` |
+| OpenTelemetry sink | native (transport seam) | `TPraxoOtelSink` and `TPraxoOtelMetrics`; caller supplies `TPraxoOtelTransport` |
 | Subagent delegation | native (synchronous seam) | `TPraxoSubagentManager.Run`; no asynchronous manager |
 | Retriever | native | `TPraxoDocument`, `TPraxoRetriever`, `PraxoRetrieveDocuments` |
 

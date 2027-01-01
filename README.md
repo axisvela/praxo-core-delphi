@@ -9,12 +9,12 @@ PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framewo
 | Package | `PRAXO-CORE` |
 | Registry | [GitHub release / OPM](https://github.com/axisvela/praxo-core/releases) |
 | Install | `Download Delphi assets from https://github.com/axisvela/praxo-core/releases` |
-| Current version | `0.23.0` |
+| Current version | `0.24.0` |
 | Registry publication | published |
-| Publication status | published 0.15.0 on OPM (OPM VersionAsString 0.15.0.0); source tag delphi/v0.23.0; 0.22.0 OPM zip/json on GitHub release; Lazarus IDE/widgetsets unverified; DPM deferred; FPC 3.2.2 evidence |
-| Canonical source tag | [`delphi/v0.23.0`](https://github.com/axisvela/praxo-core/tree/delphi/v0.23.0) |
+| Publication status | published 0.15.0 on OPM (OPM VersionAsString 0.15.0.0); source tag delphi/v0.24.0; 0.22.0 OPM zip/json on GitHub release; Lazarus IDE/widgetsets unverified; DPM deferred; FPC 3.2.2 evidence |
+| Canonical source tag | `delphi/v0.24.0` (staged, not created) |
 | Tier | Core |
-| Contract | `SPEC_VERSION` `0.4.0` |
+| Contract | `SPEC_VERSION` `0.5.0` |
 | Documentation | https://axisvela.github.io/praxo-core/languages/delphi/ |
 | License | MIT |
 
@@ -26,7 +26,7 @@ PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framewo
 - MCP client: native
 - Harmovela sink: native
 - OpenTelemetry sink: native
-- Subagent delegation: native (synchronous seam)
+- Subagent delegation: native (governed)
 - Retriever: native
 
 ## Quick start
@@ -49,7 +49,7 @@ See the [full Delphi / Free Pascal README](language/delphi/README.md) for comple
 | MCP client | native | `TPraxoMcpClient`; stdio and `TPraxoHttpMcpTransport` for Streamable HTTP 2025-03-26 with redirect refusal, bounded reads, timeout classification (`MCP_TIMEOUT`), and loopback success/redirect/timeout fixtures |
 | Harmovela sink | native | `TPraxoHarmovelaSink`; `fphttpclient` default transport rejects redirects, bounds reads and 30-second connect/I/O timeouts, supports `TimeoutMs`, and has loopback fixtures |
 | OpenTelemetry sink | native | `TPraxoOtelSink` and `TPraxoOtelMetrics`; `fphttpclient` default transport rejects redirects, bounds reads and 30-second connect/I/O timeouts, supports `TimeoutMs`, and allows caller-supplied `TPraxoOtelTransport` |
-| Subagent delegation | native (synchronous seam) | `TPraxoSubagentManager.Run`; no asynchronous manager |
+| Subagent delegation | native (governed) | `TPraxoContract04Delegation` inherited policy, frozen scope, depth and shared budgets; legacy `TPraxoSubagentManager` removed |
 | Retriever | native | `TPraxoDocument`, `TPraxoRetriever`, `PraxoRetrieveDocuments` |
 
 ## Examples
@@ -58,7 +58,7 @@ Runnable examples live under [`language/delphi/examples`](language/delphi/exampl
 
 | Example | What it shows |
 | --- | --- |
-| [advanced-delegation](language/delphi/examples/advanced-delegation) | Application-level parent/child delegation plus six governance negative checks. |
+| [advanced-delegation](language/delphi/examples/advanced-delegation) | Governed `TPraxoContract04Delegation` parent/child delegation plus six governance negative checks. |
 | [checkpoint](language/delphi/examples/checkpoint) | This example uses the Delphi Core checkpoint allowlist for a registered payload round trip. |
 | [consumer](language/delphi/examples/consumer) | This example uses the source Delphi/Free Pascal Core with a deterministic host, one registered `record` tool, an explicit tool scope, and a policy that permits only the `public` target. It does not use a network or a live model. |
 | [event-sink](language/delphi/examples/event-sink) | This example uses Delphi Core sink composition to fan out events and filter the tool-only stream. |

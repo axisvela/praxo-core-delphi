@@ -13,8 +13,8 @@ PRAXO-CORE（praxo-core、praxocore）是一个可嵌入、MIT 许可的 Agent �
 | 安装 | `Download Delphi assets from https://github.com/axisvela/praxo-core/releases` |
 | 当前源码版本 | `0.24.0` |
 | 注册表发布 | 已发布 |
-| 发布状态 | published 0.15.0 on OPM (OPM VersionAsString 0.15.0.0); source tag delphi/v0.24.0; 0.22.0 OPM zip/json on GitHub release; Lazarus IDE/widgetsets unverified; DPM deferred; FPC 3.2.2 evidence |
-| 规范源码标签 | `delphi/v0.24.0`（暂存，尚未创建） |
+| 发布状态 | published 0.15.0 on OPM (OPM VersionAsString 0.15.0.0); source tag delphi/v0.24.0 pushed; 0.22.0 OPM zip/json on GitHub release; Lazarus IDE/widgetsets unverified; DPM deferred; FPC 3.2.2 evidence |
+| 规范源码标签 | [`delphi/v0.24.0`](https://github.com/axisvela/praxo-core/tree/delphi/v0.24.0) |
 | 层级 | Core |
 | 契约 | `SPEC_VERSION` `0.5.0` |
 | 文档 | [中文文档](https://axisvela.github.io/praxo-core/zh-CN/languages/delphi/) / [English](https://axisvela.github.io/praxo-core/languages/delphi/) |
